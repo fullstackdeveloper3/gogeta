@@ -1,0 +1,9 @@
+print(1+2)
+x = 34
+y =56
+print(x+y)
+# do make function to sum two number 
+def sum_numbers(num1, num2):
+    return num1 + num2
+
+sum_numbers()

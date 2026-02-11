@@ -1,0 +1,6 @@
+a = 5
+b = 7
+
+# do make function to sum two numbers
+
+print(a + b)

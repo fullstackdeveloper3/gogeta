@@ -1,0 +1,4 @@
+// do function which have two inputs to sum
+def sum_values(input1, input2):
+    return input1 + input2
+sum_values(1 + 2)

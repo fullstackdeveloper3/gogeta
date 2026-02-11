@@ -1,0 +1,9 @@
+// Welcome to Runix CodeTalk
+console.log("Hello, Runix!");
+function greet(name) {
+  return "Hello, " + name + "!";
+}
+
+// How to call the function:
+let message = greet("World");
+console.log(message); // Output: Hello, World!

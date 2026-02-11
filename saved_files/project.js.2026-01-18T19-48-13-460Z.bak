@@ -1,0 +1,4 @@
+// do create a hello world function
+function helloWorld() {
+    return "Hello, World!";
+}

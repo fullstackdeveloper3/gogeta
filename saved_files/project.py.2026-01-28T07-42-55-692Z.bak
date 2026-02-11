@@ -1,0 +1,4 @@
+// Welcome to Runix
+// do create a hello world function
+def hello_world():
+    return "Hello, World!"
